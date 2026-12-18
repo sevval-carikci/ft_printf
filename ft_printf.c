@@ -17,11 +17,11 @@ static int  ft_format(va_list list, char c)
     }
     else if (c == 'p')
     {
-        va_arg(list, void *);
+        ft_putptr(va_arg(list, void *));
     }
     else if (c == 'x' || c == 'X' || c == 'u')
     {
-        va_arg(list, unsigned int);
+        ft_puthex(va_arg(list, unsigned int));
     }
     else if (c == '%')
     {
@@ -52,4 +52,3 @@ int ft_printf(const char *str, ...)
     }
     va_end(list);
 }
-
