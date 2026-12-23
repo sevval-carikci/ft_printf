@@ -32,7 +32,6 @@ int	ft_printf(const char *str, ...)
 	va_start(list, str);
 	i = 0;
 	len = 0;
-
 	while (str[i] != '\0')
 	{
 		if (str[i] == '%' && ft_check(str[i + 1]))
