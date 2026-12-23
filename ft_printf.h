@@ -4,7 +4,7 @@
 # include <stdarg.h>
 
 int	ft_printf(const char *str, ...);
-int	ft_format(va_list list, char c);
+int	ft_format(va_list *list, char c);
 int	ft_putchar(char c);
 int	ft_check(char c);
 int	ft_puthex(unsigned long long n, char c);
